@@ -22,6 +22,6 @@ Lưu ý do sai sót về việc chuẩn bị chạy Demo web nên sẽ yêu cầ
   
 2. Vào mục Database bấm Open. Nếu lỗi thì kiểm tra cổng SQL xem số có chính xác không.
   
-3. Khi vào rồi bạn phải tự thêm cái Database vào. Database sẽ bao gồm Sản phẩm và Tài khoản. Sản phẩm sẽ bao gồm: Tên món ăn, Số tiền, Hình ảnh chèn vào, Số lượng món ăn ki đặt hàng. Tài khoản bao gồm: Tên tài khoản, email, số DT, Hình ảnh, Vai trò người dùng, Mật khẩu,...
+3. Khi vào rồi bạn phải tự thêm cái Database vào. Database sẽ bao gồm Sản phẩm và Tài khoản. Sản phẩm sẽ bao gồm: Tên món ăn, Số tiền, Hình ảnh chèn vào, Số lượng món ăn khi đặt hàng. Tài khoản bao gồm: Tên tài khoản, email, số DT, Hình ảnh, Vai trò người dùng, Mật khẩu,...
 
 -End-
